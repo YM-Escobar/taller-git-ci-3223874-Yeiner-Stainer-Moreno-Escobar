@@ -22,5 +22,15 @@ function sumar(a, b) {
 // Llama a la función con valores de ejemplo
 sumar(45, 12); 
 
+// Función requerida: agregarItem
+const agregarItem = (texto) => {
+    const lista = document.getElementById('lista');
+    if (lista) {
+        const nuevoItem = document.createElement('li');
+        nuevoItem.textContent = texto;
+        lista.appendChild(nuevoItem);
+    }
+};
+
 // Muestra el mensaje de estado final
 console.log("App lista");
