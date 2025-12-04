@@ -1,0 +1,29 @@
+# Directorios de dependencias y build (siempre ignorar)
+/node_modules
+/dist
+/build
+/out
+
+# Archivos de log
+*.log
+npm-debug.log*
+
+# Archivos de cache
+.eslintcache
+.stylelintcache
+
+# Directorios de configuraciones específicas
+/.vscode
+/.idea
+
+# Archivos generados automáticamente
+# (e.g., manifiestos de Gatsby, Next.js, etc.)
+public
+.next
+.cache
+
+# Archivos de entorno y seguridad
+.env
+.env.development
+.env.production
+.git/
